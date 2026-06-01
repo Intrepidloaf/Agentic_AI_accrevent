@@ -1,0 +1,6 @@
+python-magic
+PyMuPDF
+pandas
+openpyxl
+python-pptx
+python-docx
